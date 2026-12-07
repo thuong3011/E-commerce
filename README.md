@@ -3,7 +3,6 @@
 * Đăng nhập bằng Facebook
 * Thanh toán online = MOMO
 * Gửi mail thông báo
-* Chatbot tư vấn đơn giản call api Gemini
 * Gợi ý sản phẩm
 
 ## 🚀 Các Tính Năng Cốt Lõi
@@ -40,7 +39,7 @@ Sử dụng bộ công nghệ hiện đại, hiệu năng cao và có tính ổn
 | **Frontend** | **Razor View Engine** | Cho phép nhúng C# vào HTML, giao diện thân thiện (kết hợp với **Bootstrap** và **jQuery**). |
 
 ### DEMO
--Xem ảnh ở thư mục [tailieubaocao/anhchucnanghethong ](https://github.com/thuong3011/Project1/tree/main/Tailieubaocao/anhchucnanghethong)
+-Xem ảnh ở thư mục [tailieubaocao/anhchucnanghethong ](https://github.com/thuong3011/E-commerce/tree/main/Tailieubaocao/anhchucnanghethong)
 </br>
 
 
